@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parts Store | Changi Inverter Repair Center</title>
+    <meta name="description" content="Buy high-quality inverter parts including capacitors, IGBTs, and control boards.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            900: '#134e4a',
+                            950: '#042f2e',
+                        },
+                        dark: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-gradient-modern text-slate-200 antialiased selection:bg-brand-500 selection:text-white min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-2">
+                        <i class="ph ph-lightning text-brand-500 text-3xl"></i>
+                        <div class="flex flex-col justify-center">
+                            <span class="font-bold text-2xl tracking-tight text-white leading-none">Changi <span class="text-brand-500">Inverter Repair Center</span></span>
+                            <span class="text-[11px] text-slate-300 font-medium tracking-wide mt-1">Under the company of ISM Reliant Enterprises (PVT) LTD</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Home</a>
+                    <a href="services.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Services</a>
+                    <a href="inverters.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Inverters</a>
+                    <a href="parts.html" class="nav-link text-white font-medium active">Parts Store</a>
+                    <a href="contact.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Contact</a>
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-300 hover:text-brand-500 hover:border-brand-500 transition-all">
+                        <i class="ph ph-shopping-cart text-xl"></i>
+                    </a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="ph ph-list text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/10">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+                <a href="index.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Home</a>
+                <a href="services.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Services</a>
+                <a href="inverters.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Inverters</a>
+                <a href="parts.html" class="block px-3 py-2 text-white font-medium">Parts Store</a>
+                <a href="contact.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-32 pb-16 relative overflow-hidden bg-brand-900/10 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 fade-up">Inverter <span class="text-blue-500">Parts Store</span></h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto fade-up stagger-1">Genuine and OEM replacement components for major inverter brands.</p>
+        </div>
+    </header>
+
+    <main class="flex-grow py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <!-- Filter / Search Header -->
+        <div class="mb-12 flex flex-col md:flex-row justify-between items-center gap-6 glass p-6 rounded-2xl border border-white/10 fade-up">
+            <div class="flex items-center gap-4 w-full md:w-auto">
+                <div class="relative w-full md:w-64">
+                    <i class="ph ph-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input type="text" placeholder="Search parts..." class="w-full bg-dark-950 border border-white/10 rounded-full py-3 pl-12 pr-4 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all">
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-4 w-full md:w-auto overflow-x-auto pb-2 md:pb-0 hide-scrollbar">
+                <button class="px-5 py-2 rounded-full bg-brand-500 text-white font-medium text-sm whitespace-nowrap">All Parts</button>
+                <button class="px-5 py-2 rounded-full glass text-slate-300 hover:text-white border border-white/10 hover:border-brand-500 transition-all text-sm whitespace-nowrap">Control Boards</button>
+                <button class="px-5 py-2 rounded-full glass text-slate-300 hover:text-white border border-white/10 hover:border-brand-500 transition-all text-sm whitespace-nowrap">Capacitors</button>
+                <button class="px-5 py-2 rounded-full glass text-slate-300 hover:text-white border border-white/10 hover:border-brand-500 transition-all text-sm whitespace-nowrap">IGBT Modules</button>
+            </div>
+        </div>
+
+        <!-- Parts Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Part Item 1 -->
+            <div class="glass rounded-2xl overflow-hidden border border-white/10 group hover:border-brand-500/50 hover:shadow-[0_0_20px_rgba(20,184,166,0.15)] transition-all fade-up">
+                <div class="h-48 overflow-hidden relative img-zoom-container bg-dark-800 flex items-center justify-center p-4">
+                    <!-- Using generated image -->
+                    <img src="assets/images/inverter_part_board_1773293652624.png" alt="Control Board" class="w-full h-full object-cover rounded-xl shadow-lg">
+                    <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">Sale</div>
+                </div>
+                <div class="p-6">
+                    <div class="text-xs text-brand-500 font-semibold mb-1 uppercase tracking-wider">Control Board</div>
+                    <h3 class="text-white font-bold text-lg mb-2">SMA Sunny Boy Control PCB V2.1</h3>
+                    <p class="text-slate-400 text-sm mb-4 line-clamp-2">Genuine replacement main board for SMA 3.0-5.0 series. Fully tested.</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex flex-col">
+                            <span class="text-xs text-slate-500 line-through">$349.00</span>
+                            <span class="text-xl font-bold text-white">$285.00</span>
+                        </div>
+                        <button class="w-10 h-10 rounded-full bg-blue-500/10 text-blue-500 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors">
+                            <i class="ph-bold ph-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part Item 2 -->
+            <div class="glass rounded-2xl overflow-hidden border border-white/10 group hover:border-brand-500/50 hover:shadow-[0_0_20px_rgba(20,184,166,0.15)] transition-all fade-up stagger-1">
+                 <div class="h-48 overflow-hidden relative bg-dark-800 flex items-center justify-center p-6">
+                    <!-- Placeholder generic icon for capacitors since I didn't gen one -->
+                    <i class="ph-duotone ph-battery-charging text-7xl text-slate-500 group-hover:text-brand-500 transition-colors"></i>
+                </div>
+                <div class="p-6">
+                    <div class="text-xs text-brand-500 font-semibold mb-1 uppercase tracking-wider">Capacitor</div>
+                    <h3 class="text-white font-bold text-lg mb-2">Epcos 450V 4700uF Electrolytic</h3>
+                    <p class="text-slate-400 text-sm mb-4 line-clamp-2">High voltage DC link capacitor commonly used in central inverters.</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold text-white">$45.00</span>
+                        </div>
+                        <button class="w-10 h-10 rounded-full bg-blue-500/10 text-blue-500 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors">
+                            <i class="ph-bold ph-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part Item 3 -->
+            <div class="glass rounded-2xl overflow-hidden border border-white/10 group hover:border-brand-500/50 hover:shadow-[0_0_20px_rgba(20,184,166,0.15)] transition-all fade-up stagger-2">
+                <div class="h-48 overflow-hidden relative bg-dark-800 flex items-center justify-center p-6">
+                    <i class="ph-duotone ph-cpu text-7xl text-slate-500 group-hover:text-brand-500 transition-colors"></i>
+                </div>
+                <div class="p-6">
+                    <div class="text-xs text-brand-500 font-semibold mb-1 uppercase tracking-wider">IGBT Module</div>
+                    <h3 class="text-white font-bold text-lg mb-2">Infineon 1200V 100A IGBT Dual</h3>
+                    <p class="text-slate-400 text-sm mb-4 line-clamp-2">High power switching module for VFDs and industrial inverters.</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold text-white">$120.00</span>
+                        </div>
+                        <button class="w-10 h-10 rounded-full bg-blue-500/10 text-blue-500 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors">
+                            <i class="ph-bold ph-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Part Item 4 -->
+            <div class="glass rounded-2xl overflow-hidden border border-white/10 group hover:border-brand-500/50 hover:shadow-[0_0_20px_rgba(20,184,166,0.15)] transition-all fade-up stagger-3">
+                 <div class="h-48 overflow-hidden relative bg-dark-800 flex items-center justify-center p-6">
+                    <i class="ph-duotone ph-fan text-7xl text-slate-500 group-hover:text-brand-500 transition-colors"></i>
+                </div>
+                <div class="p-6">
+                    <div class="text-xs text-brand-500 font-semibold mb-1 uppercase tracking-wider">Cooling</div>
+                    <h3 class="text-white font-bold text-lg mb-2">Delta 24V DC Brushless Fan</h3>
+                    <p class="text-slate-400 text-sm mb-4 line-clamp-2">High airflow cooling fan for Huawei and Growatt strings.</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold text-white">$32.00</span>
+                        </div>
+                        <button class="w-10 h-10 rounded-full bg-blue-500/10 text-blue-500 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors">
+                            <i class="ph-bold ph-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+             <!-- Part Item 5 -->
+            <div class="glass rounded-2xl overflow-hidden border border-white/10 group hover:border-brand-500/50 hover:shadow-[0_0_20px_rgba(20,184,166,0.15)] transition-all fade-up">
+                 <div class="h-48 overflow-hidden relative img-zoom-container bg-dark-800 flex items-center justify-center border-b border-white/5 p-4">
+                    <img src="assets/images/inverter_part_board_1773293652624.png" alt="Inverter Board Part 2" class="w-full h-full object-cover rounded-xl opacity-80 mix-blend-screen scale-x-[-1]">
+                </div>
+                <div class="p-6">
+                    <div class="text-xs text-brand-500 font-semibold mb-1 uppercase tracking-wider">Sensor Board</div>
+                    <h3 class="text-white font-bold text-lg mb-2">Fronius Primo AC/DC Sense PCB</h3>
+                    <p class="text-slate-400 text-sm mb-4 line-clamp-2">OEM measuring board for Fronius Primo snap inverters.</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold text-white">$145.00</span>
+                        </div>
+                        <button class="w-10 h-10 rounded-full bg-blue-500/10 text-blue-500 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors">
+                            <i class="ph-bold ph-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="flex justify-center mt-16 fade-up">
+            <nav class="flex items-center gap-2">
+                <button class="w-10 h-10 rounded-full glass border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 transition-colors disabled:opacity-50">
+                    <i class="ph-bold ph-caret-left"></i>
+                </button>
+                <button class="w-10 h-10 rounded-full bg-brand-500 text-white font-bold flex items-center justify-center shadow-[0_0_15px_rgba(20,184,166,0.4)]">1</button>
+                <button class="w-10 h-10 rounded-full glass border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 transition-colors">2</button>
+                <button class="w-10 h-10 rounded-full glass border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 transition-colors">3</button>
+                <span class="text-slate-500 mx-2">...</span>
+                <button class="w-10 h-10 rounded-full glass border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-brand-500 transition-colors">
+                    <i class="ph-bold ph-caret-right"></i>
+                </button>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm">© 2026 Changi Inverter Repair Center. All rights reserved.</p>
+                <div class="flex space-x-6 text-sm">
+                    <a href="index.html" class="text-slate-500 hover:text-white transition-colors">Home</a>
+                    <a href="contact.html" class="text-slate-500 hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

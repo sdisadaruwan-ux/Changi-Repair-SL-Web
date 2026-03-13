@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inverters | Changi Inverter Repair Center</title>
+    <meta name="description" content="Explore our range of high-efficiency new and refurbished solar inverters.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            900: '#134e4a',
+                            950: '#042f2e',
+                        },
+                        dark: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-gradient-modern text-slate-200 antialiased selection:bg-brand-500 selection:text-white min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-2">
+                        <i class="ph ph-lightning text-brand-500 text-3xl"></i>
+                        <div class="flex flex-col justify-center">
+                            <span class="font-bold text-2xl tracking-tight text-white leading-none">Changi <span class="text-brand-500">Inverter Repair Center</span></span>
+                            <span class="text-[11px] text-slate-300 font-medium tracking-wide mt-1">Under the company of ISM Reliant Enterprises (PVT) LTD</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Home</a>
+                    <a href="services.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Services</a>
+                    <a href="inverters.html" class="nav-link text-white font-medium active">Inverters</a>
+                    <a href="parts.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Parts Store</a>
+                    <a href="contact.html" class="nav-link text-slate-300 hover:text-white font-medium transition-colors">Contact</a>
+                    <a href="contact.html" class="bg-brand-500 hover:bg-brand-600 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-[0_0_15px_rgba(20,184,166,0.5)] hover:shadow-[0_0_25px_rgba(20,184,166,0.7)] flex items-center gap-2">
+                        Book Repair <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="ph ph-list text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/10">
+            <div class="px-4 pt-2 pb-6 space-y-2 flex flex-col">
+                <a href="index.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Home</a>
+                <a href="services.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Services</a>
+                <a href="inverters.html" class="block px-3 py-2 text-white font-medium">Inverters</a>
+                <a href="parts.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Parts Store</a>
+                <a href="contact.html" class="block px-3 py-2 text-slate-300 hover:text-white font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-32 pb-16 relative overflow-hidden bg-brand-900/10 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 fade-up">Premium <span class="text-indigo-500">Inverter Units</span></h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto fade-up stagger-1">Discover our collection of brand new and certified refurbished high-efficiency solar inverters.</p>
+        </div>
+    </header>
+
+    <main class="flex-grow py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <!-- Featured Product List -->
+        <div class="space-y-16">
+            <!-- Product 1 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center glass p-8 md:p-12 rounded-3xl border border-white/10 fade-up">
+                <div class="order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-bold uppercase tracking-wider mb-6 border border-indigo-500/20">
+                        New Arrival
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">SolariX Pro 10kW Hybrid</h2>
+                    <p class="text-slate-400 text-lg mb-6 leading-relaxed">
+                        A modern, sleek, and highly efficient hybrid solar inverter designed for demanding residential and light commercial applications. Offers seamless battery integration and 98%+ efficiency.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-lightning text-indigo-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Max Output</p>
+                                <p class="text-white font-semibold">10,000 W</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-battery-charging text-indigo-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Battery Ready</p>
+                                <p class="text-white font-semibold">48V Li-ion</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-wifi-high text-indigo-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Connectivity</p>
+                                <p class="text-white font-semibold">WiFi / App</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-shield-check text-indigo-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Warranty</p>
+                                <p class="text-white font-semibold">10 Years</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-center">
+                        <span class="text-3xl font-extrabold text-white">$2,199.00</span>
+                        <button class="bg-indigo-500 hover:bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold transition-all shadow-[0_0_15px_rgba(99,102,241,0.5)] flex items-center gap-2">
+                            Add to Cart <i class="ph-bold ph-shopping-cart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="rounded-2xl overflow-hidden glass p-4 border border-white/5 bg-dark-800 shadow-2xl img-zoom-container relative">
+                        <!-- Adding a modern backdrop element inside -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-indigo-500/10 to-transparent mix-blend-overlay"></div>
+                        <img src="assets/images/inverter_unit_modern_1773293670324.png" alt="Modern Solar Inverter" class="w-full h-auto object-cover rounded-xl relative z-10">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 (Refurbished) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center glass p-8 md:p-12 rounded-3xl border border-white/10 fade-up">
+                 <div class="order-1 lg:order-1">
+                    <div class="rounded-2xl overflow-hidden glass p-4 border border-white/5 bg-dark-800 shadow-2xl img-zoom-container relative">
+                        <!-- Simulated second unit using the same image filtered -->
+                        <div class="absolute inset-0 bg-gradient-to-bl from-brand-500/10 to-transparent mix-blend-overlay"></div>
+                        <img src="assets/images/inverter_unit_modern_1773293670324.png" alt="Industrial Solar Inverter" class="w-full h-auto object-cover rounded-xl relative z-10 sepia-[0.3] hue-rotate-15">
+                    </div>
+                </div>
+                <div class="order-2 lg:order-2">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-500/10 text-brand-400 text-xs font-bold uppercase tracking-wider mb-6 border border-brand-500/20">
+                        Certified Refurbished
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">AeroGrid 5kW String Inverter</h2>
+                    <p class="text-slate-400 text-lg mb-6 leading-relaxed">
+                        Fully restored and load-tested by our certified technicians. Offers incredible value for standard grid-tied solar installations without compromising reliability.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-lightning text-brand-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Max Output</p>
+                                <p class="text-white font-semibold">5,000 W</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-plugs text-brand-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">MPPTs</p>
+                                <p class="text-white font-semibold">Dual Inputs</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-shield-check text-brand-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Condition</p>
+                                <p class="text-white font-semibold">Grade A</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph-fill ph-shield-check text-brand-500 text-xl"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Warranty</p>
+                                <p class="text-white font-semibold">2 Years (Shop)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-center">
+                        <div class="flex flex-col">
+                            <span class="text-sm text-slate-500 line-through">MSRP $1,200</span>
+                            <span class="text-3xl font-extrabold text-white">$650.00</span>
+                        </div>
+                        <button class="px-8 py-3 rounded-full font-semibold border border-brand-500 text-brand-500 hover:bg-brand-500 hover:text-white transition-all shadow-[0_0_15px_rgba(20,184,166,0)] hover:shadow-[0_0_20px_rgba(20,184,166,0.5)] flex items-center gap-2">
+                            Add to Cart <i class="ph-bold ph-shopping-cart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm">© 2026 Changi Inverter Repair Center. All rights reserved.</p>
+                <div class="flex space-x-6 text-sm">
+                    <a href="index.html" class="text-slate-500 hover:text-white transition-colors">Home</a>
+                    <a href="contact.html" class="text-slate-500 hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
